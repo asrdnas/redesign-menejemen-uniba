@@ -1,0 +1,383 @@
+body {
+  margin: 0;
+  font-family: "Poppins", sans-serif;
+  background-color: #ffc107;
+}
+
+.top-bar {
+  background-color: #0d3663;
+  padding: 8px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-left: 300px;
+  margin-right: 300px;
+  margin-bottom: 10px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+}
+
+.top-bar-left {
+  display: flex;
+  gap: 40px;
+}
+
+.top-bar a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 13px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+.top-bar a:hover {
+  color: #ffc107;
+}
+
+.top-bar a i {
+  margin-right: 5px;
+  color: #ffc107;
+}
+
+.header {
+  background-color: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  font-family: "Poppins", sans-serif;
+  height: 70px;
+  border-radius: 15px;
+
+  position: fixed;
+  top: 20;
+  left: 10px;
+  right: 10px;
+
+  z-index: 1000;
+}
+
+.header-left {
+  display: flex;
+  align-items: center;
+  margin-left: 50px;
+}
+
+.logo-uniba {
+  height: 50px;
+  margin-right: -10px;
+}
+.logo-himama {
+  height: 80px;
+}
+
+.header-title {
+  display: flex;
+  flex-direction: column;
+}
+
+.header-title p {
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 14px;
+  font-weight: 700;
+  color: #0d3663;
+  text-transform: uppercase;
+  font-family: "Poppins", sans-serif;
+  border-left: 2px solid #0d3663;
+  padding-left: 10px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+.header-title p span {
+  font-weight: 700;
+  font-size: 28px;
+  line-height: 1;
+}
+
+.header-navbar {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links a {
+  color: #0d3663;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 700;
+  transition: color 0.3s ease;
+  position: relative;
+}
+
+.nav-links a:hover {
+  color: #ffc107;
+}
+
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 3px;
+  bottom: -5px;
+  left: 0;
+  background-color: #ffc107;
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+}
+
+.kampus-merdeka-logo {
+  height: 70px;
+  margin-right: 50px;
+}
+
+.hero-section {
+  position: relative;
+  height: 530px;
+  width: 72.5%; /* Mengatur lebar untuk memberikan ruang di samping */
+  top: 25px;
+  left: 10px;
+  border-radius: 50px;
+}
+
+/* Gaya untuk gambar latar di Hero Section */
+.hero-bg-image {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  object-fit: cover;
+  object-position: center;
+  border-radius: 50px;
+  z-index: -1;
+  filter: brightness(60%);
+}
+
+.hero-content {
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.7); /* Efek bayangan teks */
+  padding-left: 5%;
+  width: 700px;
+  position: relative;
+  z-index: 1; /* Memastikan teks berada di atas gambar */
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: top;
+  margin-top: 70px;
+  margin-left: 0px;
+}
+
+.hero-welcome {
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffc107;
+  margin-bottom: 15px;
+  position: relative; /* Penting: agar ::after bisa diposisikan secara absolut */
+  margin-top: 100px;
+}
+
+.hero-welcome::after {
+  content: ""; /* Wajib untuk membuat pseudo-element */
+  position: absolute;
+  bottom: -2px; /* Jarak garis dari teks */
+  left: 0; /* Mulai garis dari sisi kiri */
+  width: 13%; /* Atur lebar garis di sini (contoh: 50%) */
+  height: 3px; /* Atur ketebalan garis */
+  background-color: #ffc107; /* Warna garis */
+}
+
+.hero-title-main {
+  font-family: "Poppins", sans-serif;
+  font-size: 40px;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+.hero-title-sub {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.hero-program {
+  font-family: "Poppins", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0;
+}
+.hero-program span {
+    text-decoration: underline;
+    text-decoration-color: #ffc107;
+    text-decoration-thickness: 3px;
+    text-underline-offset: 5px;
+}
+
+.hero-slogan {
+  font-family: "Poppins", sans-serif;
+  font-size: 18px;
+  font-weight: 500;
+  margin-top: 20px;
+  margin: 0;
+}
+.management-info {
+  position: absolute;
+  top: 130px; /* Sesuaikan agar sejajar dengan hero-section */
+  left: 1015px;
+  right: 15px; /* Menempatkan elemen di sisi kanan */
+  width: calc(27% - 30px); /* Lebar dihitung agar sesuai dengan sisa ruang */
+  height: 530px;
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+}
+
+.info-card {
+  background-color: rgb(255, 255, 255);
+  border-top-left-radius: 10px;
+  border-top-right-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding-top: 30px;
+  padding-left: 20px;
+  padding-bottom: 40px;
+  margin: 0;
+}
+.info-card2 {
+  background-color: #0d3663;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding-top: 30px;
+  padding-left: 20px;
+  padding-bottom: 10px;
+  margin: 0;
+}
+.info-card3{
+  background-color: rgb(255, 255, 255);
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  display: flex;
+  align-items: flex-start;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding-top: 30px;
+  padding-left: 20px;
+  padding-bottom: 20px;
+  margin: 0;
+}
+
+.info-icon {
+  width: 40px;
+  height: 40px;
+  font-size: 32px;
+  color: #ffc107;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.info-icon2 {
+  width: 40px;
+  height: 40px;
+  font-size: 32px;
+  color: #ffffff;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Perbaikan untuk .info-text h3 */
+.info-text h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #0d3663;
+    position: relative; /* Ini yang hilang */
+}
+
+.info-text h3::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 140px;
+    height: 2px;
+    background-color: #ffc107;
+}
+
+/* Kode .info-text2 h3 Anda sudah benar */
+.info-text2 h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #ffffff;
+    position: relative;
+}
+
+.info-text2 h3::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 93px;
+    height: 2px;
+    background-color: #ffffff;
+}
+
+.info-text3 h3 {
+    margin: 0 0 5px 0;
+    font-size: 18px;
+    color: #0d3663;
+    position: relative; /* Ini yang hilang */
+}
+
+.info-text3 h3::after {
+    content: '';
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 198px;
+    height: 2px;
+    background-color: #ffc107;
+}
+
+.info-text p {
+  margin: 0;
+  font-size: 14px;
+  color: #0d3663;
+  line-height: 1.4;
+}
+
+.info-text2 p {
+  margin: 0;
+  font-size: 14px;
+  color: #ffffff;
+  line-height: 1.4;
+}
+
+.info-text3 p {
+  margin: 0;
+  font-size: 14px;
+  color: #0d3663;
+  line-height: 1.4;
+}
